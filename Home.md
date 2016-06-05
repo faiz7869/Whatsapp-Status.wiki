@@ -1,4 +1,4 @@
-[Facebook](https://www.facebook.com/) will now include encryption feature presently Whatsapp has the same feature. As of now, Facebook massager is entertaining 900 million users worldwide. [Whatsapp](http://www.dailysmscollection.in/2015/05/attitude-status-for-whatsapp.html)
+[Facebook](https://www.facebook.com/) will now include encryption feature presently Whatsapp has the same feature. As of now, Facebook massager is entertaining 900 million users worldwide. [Whatsapp Status](http://www.dailysmscollection.in/2015/05/attitude-status-for-whatsapp.html)
 
 Facebook Started Coping Whatsapp?
 According to social marketing experts, Facebook has now started coping Whatsapp to overtake Whatsapp popularity.
